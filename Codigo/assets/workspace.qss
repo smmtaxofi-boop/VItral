@@ -1,0 +1,53 @@
+QWidget { color: @text; font-family: "@font"; font-size: @bodypx; selection-background-color: @accent; selection-color: @window; }
+QLabel { font-size: @labelpx; background: transparent; }
+QMainWindow, QDialog { background: @window; border: 0; }
+QMainWindow::separator { background: @window; width: 1px; height: 1px; }
+QMenuBar, QToolBar { background: @panel; border: 0; spacing: 4px; padding: 4px 8px; }
+QMenuBar { padding: 0; border-bottom: 1px solid @border; }
+QToolBar#tools { padding: 8px 4px; spacing: 0; }
+QToolButton#workspacePanels { background: transparent; padding: 0; border: 0; border-top: 1px solid @border; }
+QToolButton#workspacePanels:hover { background: @surface; }
+QToolButton#workspacePanels:checked { background: @surface; border-left: 2px solid @accent; }
+QToolBar::handle { width: 0; height: 0; }
+QMenu, QToolTip { background: @panel; border: 1px solid @border; padding: 4px; border-radius: @radiuspx; }
+QToolTip { padding: 6px 10px; }
+QMenu::item { padding: 6px 24px 6px 12px; border-radius: 4px; }
+QMenu::item:selected, QListView::item:hover, QTreeView::item:hover { background: @surface; }
+QMenu::separator { height: 1px; background: @border; margin: 4px 8px; }
+QPushButton, QToolButton, QLineEdit, QSpinBox, QDoubleSpinBox, QComboBox, QTextEdit, QPlainTextEdit {
+ background: @surface; border: 1px solid @border; border-radius: @radiuspx; padding: 4px 8px; min-height: 18px;
+}
+QPushButton:hover, QToolButton:hover { background: @scrollHover; }
+QPushButton:pressed, QToolButton:pressed { background: @hover; }
+QPushButton:default, QPushButton[primary="true"], QToolButton:checked { background: @accent; color: @window; border-color: @accent; }
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus, QPushButton:focus { border-color: @accent; }
+QWidget:disabled { color: @secondary; }
+QToolButton[editorToolButton="true"], QToolButton#headerAction { padding: 0; border: 0; background: transparent; }
+QToolButton[editorToolButton="true"] { min-width: 40px; max-width: 40px; min-height: 40px; max-height: 40px; }
+QToolButton#headerAction:hover { background: @surface; }
+QToolButton::menu-indicator { image: none; width: 0; }
+QToolButton#qt_toolbar_ext_button { padding: 0; min-width: 20px; }
+QLineEdit QToolButton { padding: 0; border: none; }
+QSpinBox::up-button, QSpinBox::down-button, QDoubleSpinBox::up-button, QDoubleSpinBox::down-button { width: 0; }
+QComboBox::drop-down { border: 0; width: 20px; }
+QComboBox::down-arrow { image: url(:/assets/icons/chevron-down.png); width: 10px; height: 6px; }
+QTabWidget::pane, QScrollArea, QTreeView, QListView { background: @panel; border: 0; outline: 0; }
+QTabBar::tab { background: @panel; padding: 6px 12px; color: @secondary; border: 0; }
+QTabBar::tab:selected, QTreeView::item:selected, QListView::item:selected { background: @surface; color: @text; }
+QWidget#newCanvasWelcome { background: @surround; }
+QDockWidget, QWidget#sectionTitle, QWidget#transformContent, QWidget#colorContent { background: @panel; border: 0; border-radius: @panelRadiuspx; }
+QLabel#sectionLabel, QLabel#layersTitle { color: @secondary; font-size: @sectionpx; font-weight: normal; }
+QLabel#valueLabel { color: @secondary; }
+QGroupBox { border: 1px solid @border; border-radius: @panelRadiuspx; padding: 12px; margin-top: 12px; }
+QGroupBox::title { subcontrol-origin: margin; left: 12px; }
+QScrollBar:vertical { width: 8px; background: transparent; margin: 0; }
+QScrollBar:horizontal { height: 8px; background: transparent; margin: 0; }
+QScrollBar::handle { background: @border; border-radius: 4px; min-width: 20px; min-height: 20px; }
+QScrollBar::handle:hover { background: @scrollHover; }
+QScrollBar::add-line, QScrollBar::sub-line { width: 0; height: 0; border: 0; }
+QScrollBar::add-page, QScrollBar::sub-page { background: transparent; }
+QSlider::groove:horizontal { background: @border; height: 4px; border-radius: 2px; }
+QSlider::sub-page:horizontal { background: @accent; border-radius: 2px; }
+QSlider::handle:horizontal { background: @white; width: 14px; margin: -5px 0; border-radius: 7px; }
+QProgressBar { background: @surface; border: 0; border-radius: 4px; text-align: center; }
+QProgressBar::chunk { background: @accent; border-radius: 4px; }

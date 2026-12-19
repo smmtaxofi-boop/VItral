@@ -1,0 +1,21 @@
+<RCC>
+ <qresource prefix="/">
+  <file alias="workspace.qss">workspace.qss</file>
+  <file alias="assets/icons/lucide/tool-move.svg">icons/tools/move.svg</file>
+  <file alias="assets/icons/lucide/tool-brush.svg">icons/tools/brush.svg</file>
+  <file alias="assets/icons/lucide/tool-eraser.svg">icons/tools/eraser.svg</file>
+  <file alias="assets/icons/lucide/tool-crop.svg">icons/tools/crop.svg</file>
+  <file alias="assets/icons/lucide/tool-type.svg">icons/tools/type.svg</file>
+  <file alias="assets/icons/lucide/tool-undo.svg">icons/tools/undo.svg</file>
+  <file alias="assets/icons/lucide/tool-redo.svg">icons/tools/redo.svg</file>
+  <file alias="assets/icons/lucide/tool-clone.svg">icons/tools/clone.svg</file>
+  <file alias="assets/icons/lucide/tool-shape.svg">icons/tools/shape.svg</file>
+  <file alias="assets/icons/lucide/tool-heal.svg">icons/tools/heal.svg</file>
+  <file alias="assets/icons/lucide/tool-gradient.svg">icons/tools/gradient.svg</file>
+  <file alias="assets/icons/lucide/tool-retouch.svg">icons/tools/retouch.svg</file>
+  <file alias="assets/icons/lucide/tool-hand.svg">icons/tools/hand.svg</file>
+  <file alias="assets/icons/lucide/tool-lasso.svg">icons/tools/lasso.svg</file>
+  <file alias="assets/icons/lucide/tool-wand.svg">icons/tools/wand.svg</file>
+  <file alias="assets/icons/lucide/tool-marquee.svg">icons/tools/marquee.svg</file>
+ </qresource>
+</RCC>

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "vitral": {
+      "args": [
+        "C:\\Users\\Batma\\Documents\\Codex\\2026-12-15\\gi\\outputs\\Vitral-Actualizado\\Codigo\\mcp\\vitral.mjs"
+      ],
+      "command": "C:\\Program Files\\nodejs\\node.exe"
+    }
+  }
+}
